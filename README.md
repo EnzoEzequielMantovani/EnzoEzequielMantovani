@@ -50,15 +50,29 @@ vanisur-admin (el cerebro)
 - Un motor compartido (`crm-core`) sincronizado a todas las verticales: un arreglo se hace una vez.
 - Deploy manual y verificado, gate de tests de aislamiento antes de cada publicación, y post-mortems escritos cuando algo sale mal.
 
-## Lo que sigue
+## Los dos productos nuevos
 
-Dos líneas de producto en desarrollo, dichas con su estado real.
+Se construyen desde septiembre de 2026. Los estados de abajo son medidos, no aspiracionales.
 
 **VANISUR FLEX** · [vanisur.com/flex](https://www.vanisur.com/flex)
-Plataforma de operaciones logísticas para empresas que mueven mercadería: gestión de pedidos (OMS), depósito (WMS) y transporte (TMS) conectados en un solo flujo, con motores de IA para asignar depósito y transportista, optimizar el picking y armar las rutas de reparto. Multi-inquilino por cuenta, roles por operador. Next.js 15, Prisma, PostgreSQL. La arquitectura de los tres módulos está definida y existe un prototipo de los tableros; todavía no es un producto contratable.
+Pedidos, depósito y transporte en un solo sistema: gestión de pedidos (OMS), preparación y stock
+por posición (WMS) y armado de rutas (TMS), conectados de punta a punta. Cada cuenta está aislada
+en la base, y la API acepta pedidos con clave propia y tope por minuto. Next.js 15, TypeScript,
+Prisma, PostgreSQL.
+
+*Medido el 22/09/2026, corriendo acá:* **278 pruebas pasan** y **93 de 93 pasos del recorrido de
+punta a punta**, hechos contra el servidor de verdad por HTTP, no contra maquetas. Una prueba de
+carga del 14/09 metió **10.000 pedidos por la API a 30 por segundo** en una notebook, con 44 ms en
+el percentil 95. Hay una demo para mostrar, sin clientes ni datos reales.
 
 **Vanisur Platform** · [vanisur.com/platform](https://www.vanisur.com/platform)
-La infraestructura para que agentes de IA operen una empresa de forma controlada: identidad del negocio, memoria, acciones con permisos y auditoría. Disponible hoy: los productos de IA aplicada (ventas, recepción, operaciones, auditoría) y los verticales con sus demos. En desarrollo: Vanisur Trust, la capa de identidad, autorización y auditoría. El resto está definido a nivel de arquitectura.
+Infraestructura para que un agente de IA opere una empresa sin romperla: identidad del negocio,
+memoria, acciones con permisos, auditoría que sólo se agrega y corte de acceso al instante. El
+agente habla por MCP y cada herramienta pasa por quién es, qué alcance tiene, en qué horario y con
+qué tope; lo que no pasa queda registrado igual.
+
+*Estado:* corre completa en una máquina, con pruebas, y hay una demostración publicada para
+mirarla por dentro. **No está disponible para contratar**, y ninguna empresa cargada es real.
 
 ## Actividad
 
@@ -107,7 +121,7 @@ I'm the founder and CEO of **VANISUR**, a software company in Buenos Aires that 
 
 One system, many businesses. Every client gets a site and a management panel built for their industry, and all of them depend on a central brain that issues and validates licenses. Seven verticals are live, tenants are isolated with row-level security on a single Postgres database, and a license kill-switch blocks any site whose membership is suspended.
 
-In development: **VANISUR FLEX**, a logistics operations platform (OMS, WMS and TMS in one flow, with AI for allocation, picking and routing), and **Vanisur Platform**, the identity, memory, actions, permissions and audit layer for AI agents that operate a business under control.
+Two products built in September 2026, with measured states. **VANISUR FLEX** puts orders, warehouse and transport in one system: 278 tests and 93 of 93 end-to-end steps against the real server pass as of 22/09/2026, and a load run pushed 10,000 orders through the API at 30 per second on a laptop. **Vanisur Platform** is the identity, memory, permissioned-actions and audit layer for AI agents that operate a business: it runs on one machine with tests and a published walkthrough, and it is not available to buy.
 
 The activity charts above are generated from the real git history of all my repositories, private ones included. Stack: Next.js, TypeScript, Node.js, PostgreSQL on Supabase, Prisma, Firebase, Vercel and Mercado Pago.
 
