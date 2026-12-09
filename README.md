@@ -4,10 +4,10 @@
 
 <br/><br/>
 
-[![vanisur.com](https://img.shields.io/badge/vanisur.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=F0820F)](https://www.vanisur.com)
-[![Email](https://img.shields.io/badge/vanisurdigital%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=F0820F)](mailto:vanisurdigital@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=F0820F)](https://www.linkedin.com/in/enzo-mantovani5/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-0d1117?style=for-the-badge&logo=whatsapp&logoColor=F0820F)](https://wa.me/5491178243027)
+[![vanisur.com](https://img.shields.io/badge/vanisur.com-141413?style=for-the-badge&logo=googlechrome&logoColor=D97757)](https://www.vanisur.com)
+[![Email](https://img.shields.io/badge/vanisurdigital%40gmail.com-141413?style=for-the-badge&logo=gmail&logoColor=D97757)](mailto:vanisurdigital@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-141413?style=for-the-badge&logo=linkedin&logoColor=D97757)](https://www.linkedin.com/in/enzo-mantovani5/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-141413?style=for-the-badge&logo=whatsapp&logoColor=D97757)](https://wa.me/5491178243027)
 
 </div>
 
@@ -92,17 +92,17 @@ Los tres gráficos se generan desde el historial git real de todos mis repositor
 
 Lo que efectivamente corre en producción, no una lista de deseos.
 
-![Next.js](https://img.shields.io/badge/Next.js_15-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
-![Prisma](https://img.shields.io/badge/Prisma-0d1117?style=for-the-badge&logo=prisma&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-0d1117?style=for-the-badge&logo=firebase&logoColor=FFCA28)
-![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=white)
-![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-0d1117?style=for-the-badge&logo=mercadopago&logoColor=009EE3)
-![Claude](https://img.shields.io/badge/Claude-0d1117?style=for-the-badge&logo=anthropic&logoColor=F0820F)
+![Next.js](https://img.shields.io/badge/Next.js_15-141413?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-141413?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-141413?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Node.js](https://img.shields.io/badge/Node.js-141413?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-141413?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![Supabase](https://img.shields.io/badge/Supabase-141413?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+![Prisma](https://img.shields.io/badge/Prisma-141413?style=for-the-badge&logo=prisma&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-141413?style=for-the-badge&logo=firebase&logoColor=FFCA28)
+![Vercel](https://img.shields.io/badge/Vercel-141413?style=for-the-badge&logo=vercel&logoColor=white)
+![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-141413?style=for-the-badge&logo=mercadopago&logoColor=009EE3)
+![Claude](https://img.shields.io/badge/Claude-141413?style=for-the-badge&logo=anthropic&logoColor=D97757)
 
 ## Cómo trabajo
 

@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
-<rect x="0.5" y="0.5" width="899" height="235" rx="8" fill="#0d1117" stroke="#30363d"/>
-<text x="24" y="34" font-size="15" font-weight="600" fill="#e6edf3">Actividad de desarrollo · 2026-03-23 a 2026-09-22</text>
-<text x="24" y="88" font-size="30" font-weight="700" fill="#F0820F">2.306</text>
-<text x="24" y="108" font-size="12" fill="#8b949e">commits</text>
-<text x="308" y="88" font-size="30" font-weight="700" fill="#F0820F">542 h</text>
-<text x="308" y="108" font-size="12" fill="#8b949e">horas estimadas</text>
-<text x="592" y="88" font-size="30" font-weight="700" fill="#F0820F">119</text>
-<text x="592" y="108" font-size="12" fill="#8b949e">dias con commits</text>
-<text x="24" y="166" font-size="30" font-weight="700" fill="#F0820F">48</text>
-<text x="24" y="186" font-size="12" fill="#8b949e">dias seguidos (racha maxima)</text>
-<text x="308" y="166" font-size="30" font-weight="700" fill="#F0820F">441.278</text>
-<text x="308" y="186" font-size="12" fill="#8b949e">lineas de codigo</text>
-<text x="592" y="166" font-size="30" font-weight="700" fill="#F0820F">19</text>
-<text x="592" y="186" font-size="12" fill="#8b949e">repositorios</text>
+<rect x="0.5" y="0.5" width="899" height="235" rx="8" fill="#141413" stroke="#2A2926"/>
+<text x="24" y="34" font-size="15" font-weight="600" fill="#F0EEE6">Actividad de desarrollo · 2026-03-23 a 2026-12-09</text>
+<text x="24" y="88" font-size="30" font-weight="700" fill="#D97757">4.678</text>
+<text x="24" y="108" font-size="12" fill="#9A968C">commits</text>
+<text x="308" y="88" font-size="30" font-weight="700" fill="#D97757">861 h</text>
+<text x="308" y="108" font-size="12" fill="#9A968C">horas estimadas</text>
+<text x="592" y="88" font-size="30" font-weight="700" fill="#D97757">176</text>
+<text x="592" y="108" font-size="12" fill="#9A968C">dias con commits</text>
+<text x="24" y="166" font-size="30" font-weight="700" fill="#D97757">48</text>
+<text x="24" y="186" font-size="12" fill="#9A968C">dias seguidos (racha maxima)</text>
+<text x="308" y="166" font-size="30" font-weight="700" fill="#D97757">693.673</text>
+<text x="308" y="186" font-size="12" fill="#9A968C">lineas de codigo</text>
+<text x="592" y="166" font-size="30" font-weight="700" fill="#D97757">21</text>
+<text x="592" y="186" font-size="12" fill="#9A968C">repositorios</text>
 
-<text x="24" y="222" font-size="11" fill="#8b949e">Historial git real de todos los repositorios, incluidos los privados. Las horas se estiman desde los commits: es un piso, no una medicion.</text>
+<text x="24" y="222" font-size="11" fill="#9A968C">Historial git real de todos los repositorios, incluidos los privados. Las horas se estiman desde los commits: es un piso, no una medicion.</text>
 </svg>

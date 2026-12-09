@@ -1,30 +1,76 @@
-<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><title>banner</title>
-<style>
-  html,body{margin:0;background:#0d1117}
-  .b{position:relative;width:1500px;height:500px;overflow:hidden;
-     background:radial-gradient(900px 500px at 20% 50%,#161b22 0%,#0d1117 70%);
-     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#e6edf3}
-  .grid{position:absolute;inset:0;
-     background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
-     background-size:50px 50px}
-  .logo{position:absolute;left:110px;top:70px;width:360px;height:360px;object-fit:contain}
-  .sep{position:absolute;left:530px;top:130px;width:2px;height:240px;background:#F0820F;opacity:.9}
-  .t{position:absolute;left:580px;top:150px}
-  .n{font-size:64px;font-weight:700;letter-spacing:-1px;line-height:1}
-  .r{font-size:26px;font-weight:500;color:#F0820F;margin-top:18px;letter-spacing:.5px}
-  .d{font-size:20px;color:#8b949e;margin-top:26px;line-height:1.5}
-  .f{position:absolute;left:580px;bottom:52px;font-size:15px;color:#8b949e;letter-spacing:2px;text-transform:uppercase}
-  .f b{color:#e6edf3;font-weight:600}
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Banners VANISUR</title><style>
+<!-- 09/12: los tres banners (GitHub 1500x500, LinkedIn perfil y empresa 1584x396) en los colores nuevos. Se exportan con captura del elemento a escala 2. La barra del logo de Platform va en terracota (en el archivo del sitio es violeta: se cambia al exportar). -->
+@font-face{font-family:G;src:url(file:///C:/Users/enzoe/Desktop/VANISUR/vanisur-web/assets/fonts/geist-latin.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:M;src:url(file:///C:/Users/enzoe/Desktop/VANISUR/vanisur-web/assets/fonts/source-code-pro-latin.woff2) format('woff2');font-weight:200 900}
+:root{--n:#141413;--c:#F0EEE6;--t:#D97757;--to:#B85A3C}
+*{box-sizing:border-box;margin:0}
+body{background:#555;padding:30px;display:flex;flex-direction:column;gap:30px;font-family:G,sans-serif}
+.lienzo{position:relative;overflow:hidden;background:var(--n);color:var(--c)}
+.puntos{position:absolute;inset:0;background-image:radial-gradient(rgba(240,238,230,.09) 1.3px,transparent 1.6px);background-size:24px 24px}
+.luz{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(217,119,87,.22),transparent 72%)}
+.marca{display:flex;align-items:center;gap:.42em;line-height:1}
+.marca svg{height:1.15em;width:auto;display:block}
+.marca span{letter-spacing:.09em;font-weight:600}.marca span i{font-style:normal;font-weight:400}
+.prod{display:flex;align-items:center;gap:28px}
+.prod .sep{width:1px;height:26px;background:rgba(240,238,230,.18)}
+.prod img{display:block}
+.k{font-family:M,monospace;font-weight:500;letter-spacing:.06em;color:rgba(240,238,230,.55)}
+.k b{color:var(--t);font-weight:500}
+h1,.h{font-weight:700;letter-spacing:-.035em;line-height:1.02}
+.h em{font-style:normal;color:var(--t)}
+.linea{position:absolute;height:1px;background:rgba(240,238,230,.12)}
+/* GitHub 1500x500 */
+#gh{width:1500px;height:500px}
+#gh .puntos{-webkit-mask-image:linear-gradient(90deg,transparent 30%,#000 75%);mask-image:linear-gradient(90deg,transparent 30%,#000 75%)}
+#gh .luz{width:900px;height:900px;right:-260px;top:-200px}
+#gh .izq{position:absolute;left:96px;top:96px}
+#gh h1{font-size:92px}
+#gh .rol{font-size:30px;font-weight:500;color:rgba(240,238,230,.62);margin-top:18px;letter-spacing:-.01em}
+#gh .rol b{color:var(--c);font-weight:600}
+#gh .emb{position:absolute;right:120px;top:106px;display:flex;flex-direction:column;align-items:center;gap:30px}
+#gh .emb svg{width:200px;height:auto}
+#gh .emb .marca{font-size:34px}
+#gh .linea{left:96px;right:96px;top:384px}
+#gh .pie{position:absolute;left:96px;right:96px;top:408px;display:flex;justify-content:space-between;align-items:center}
+#gh .k{font-size:19px}
+/* LinkedIn 1584x396: la foto o el logo tapan abajo a la izquierda; todo va del centro a la derecha */
+.li{width:1584px;height:396px}
+.li .puntos{-webkit-mask-image:linear-gradient(90deg,transparent 25%,#000 70%);mask-image:linear-gradient(90deg,transparent 25%,#000 70%)}
+.li .luz{width:900px;height:900px;right:-340px;top:-250px;background:radial-gradient(closest-side,rgba(217,119,87,.2),transparent 72%)}
+.li .bloque{position:absolute;left:560px;right:110px;top:92px}
+.li .marca{font-size:26px}
+.li .h{font-size:54px;margin-top:22px}
+.li .pie{display:flex;align-items:center;justify-content:space-between;margin-top:26px}
+.li .k{font-size:17px}
 </style></head><body>
-<div class="b"><div class="grid"></div>
-  <img class="logo" src="logo-v-blanca.png" alt="VANISUR">
-  <div class="sep"></div>
-  <div class="t">
-    <div class="n">Enzo Mantovani</div>
-    <div class="r">Founder &amp; CEO · VANISUR</div>
-    <div class="d">Infraestructura digital para negocios.<br>Sitios, paneles de gestión y CRM por vertical, sobre un cerebro central de licencias.</div>
+<svg width="0" height="0" style="position:absolute"><defs><path id="v" d="M16.6 32.7L35.8 28.9Q37.4 28.7 37.8 30.4L47.3 69.8L68.2 24.3Q69.3 22 71.5 21.6L97 16.6Q99.3 16.4 98 18.7L58.6 86.4Q57.8 87.8 56.4 87.8L34.9 88.5Q33.3 88.5 33 87L15.6 34.7Q15.3 33 16.6 32.7Z"/></defs></svg>
+
+<div id="gh" class="lienzo"><div class="puntos"></div><div class="luz"></div>
+  <div class="izq"><h1>Enzo Mantovani</h1><p class="rol">Fundador y CEO de <b>VANISUR</b></p></div>
+  <div class="emb"><svg viewBox="14 15 86 75"><use href="#v" fill="#D97757"/></svg>
+    <div class="marca"><span>VANI<i>SUR</i></span></div></div>
+  <div class="linea"></div>
+  <div class="pie">
+    <div class="prod"><span class="k">Productos</span><img src="file:///C:/Users/enzoe/Desktop/VANISUR/vanisur-web/assets/images/logo/flex-logo-blanco.svg" style="height:40px"><div class="sep"></div><img src="file:///C:/Users/enzoe/Desktop/VANISUR/vanisur-web/assets/images/logo/platform-logo-blanco.svg" style="height:30px"></div>
+    <div class="k"><b>vanisur.com</b> &nbsp;·&nbsp; Buenos Aires, Argentina</div>
   </div>
-  <div class="f"><b>vanisur.com</b> &nbsp;·&nbsp; Buenos Aires, Argentina</div>
+</div>
+
+<div id="li-perfil" class="lienzo li"><div class="puntos"></div><div class="luz"></div>
+  <div class="bloque">
+    <div class="marca"><svg viewBox="14 15 86 75"><use href="#v" fill="#D97757"/></svg><span>VANI<i>SUR</i></span></div>
+    <p class="h">Sistemas que venden, atienden<br>y operan <em>por vos.</em></p>
+    <div class="pie"><div class="prod"><img src="file:///C:/Users/enzoe/Desktop/VANISUR/vanisur-web/assets/images/logo/flex-logo-blanco.svg" style="height:36px"><div class="sep"></div><img src="file:///C:/Users/enzoe/Desktop/VANISUR/vanisur-web/assets/images/logo/platform-logo-blanco.svg" style="height:27px"></div>
+      <div class="k"><b>vanisur.com</b></div></div>
+  </div>
+</div>
+
+<div id="li-empresa" class="lienzo li"><div class="puntos"></div><div class="luz"></div>
+  <div class="bloque">
+    <div class="marca"><svg viewBox="14 15 86 75"><use href="#v" fill="#D97757"/></svg><span>VANI<i>SUR</i></span></div>
+    <p class="h">Sistemas que venden, atienden<br>y operan <em>por vos.</em></p>
+    <div class="pie"><div style="font-size:21px;color:rgba(240,238,230,.66)">Webs y paneles para negocios. Software a medida e IA para empresas.</div>
+      <div class="k"><b>vanisur.com</b></div></div>
+  </div>
 </div>
 </body></html>
